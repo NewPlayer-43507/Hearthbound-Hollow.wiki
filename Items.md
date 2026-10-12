@@ -24,7 +24,7 @@
 
 ### Secondary
 * Ancient Effigy: Random effect based on a dice roll, used once every three rooms
-** Flame: Stream of fire spinning around you dealing 2 damage every second
+* *  Flame: Stream of fire spinning around you dealing 2 damage every second
 ** Frost: Stream of mist that slows enemies by 50%
 ** Bolt: Random Beam of electricity dealing 4 damage
 ** Bramble Wings: Gain flight for 20 seconds

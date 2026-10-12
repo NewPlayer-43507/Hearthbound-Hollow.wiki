@@ -23,8 +23,7 @@
 * Gallon Water Jug: 1 damage, 2% chance to inflict concussed on target, as a bonus action the character can drink from it if they fill it with water to gain a temporary 2 hit points and a 0.2 increase to speed and strength for 30 seconds
 
 ### Secondary
-* Ancient Effigy: Random effect based on a dice roll, used once every three rooms
- *  Flame: Stream of fire spinning around you dealing 2 damage every second
+* Ancient Effigy: Random effect based on a dice roll, used once every three rooms * Flame: Stream of fire spinning around you dealing 2 damage every second
  * Frost: Stream of mist that slows enemies by 50%
  * Bolt: Random Beam of electricity dealing 4 damage
  * Bramble Wings: Gain flight for 20 seconds

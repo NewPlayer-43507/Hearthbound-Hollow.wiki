@@ -23,12 +23,13 @@
 * Gallon Water Jug: 1 damage, 2% chance to inflict concussed on target, as a bonus action the character can drink from it if they fill it with water to gain a temporary 2 hit points and a 0.2 increase to speed and strength for 30 seconds
 
 ### Secondary
-* Ancient Effigy: Random effect based on a dice roll, used once every three rooms * Flame: Stream of fire spinning around you dealing 2 damage every second
- * Frost: Stream of mist that slows enemies by 50%
- * Bolt: Random Beam of electricity dealing 4 damage
- * Bramble Wings: Gain flight for 20 seconds
- * Bramble Quake: Random Stalagmites rise from the ground dealing 3 damage
- * Eldritch Familiar: Spawns Eldritch familiar for 10 seconds
+* Ancient Effigy: Random effect based on a dice roll, used once every three rooms 
+  * Flame: Stream of fire spinning around you dealing 2 damage every second
+  * Frost: Stream of mist that slows enemies by 50%
+  * Bolt: Random Beam of electricity dealing 4 damage
+  * Bramble Wings: Gain flight for 20 seconds
+  * Bramble Quake: Random Stalagmites rise from the ground dealing 3 damage
+  * Eldritch Familiar: Spawns Eldritch familiar for 10 seconds
 * Well-Known Buffet: The user scarfs down an assortment of different breakfast food items, they gain 4 temporary hit points but their speed decreases by 1.5 for 30 seconds. The hit points don’t share this timer.
 * The Finger: Flip off the enemy, works like the chaos card from tboi in that it will one shot any regular enemy it hits and half the HP of any boss it’s used on.
 * Green-Card: Prove your innocence and your right to not be deported. Increases the luck stat of the character it's used with by 1.
